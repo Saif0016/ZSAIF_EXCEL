@@ -1,0 +1,48 @@
+@Metadata.layer: #CORE
+
+annotate entity ZC_0226_SD with
+
+{
+  @EndUserText.label: 'Cost Center'
+  @UI.lineItem: [ { position: 10, label: 'Cost Center' },
+                   { type: #FOR_ACTION , dataAction: 'downloadTemplate' , label: 'Download Template' } ]
+  @UI.selectionField: [ { position: 10 } ]
+  Costcenter;
+
+  @EndUserText.label: 'Cost Center Group'
+  @UI.lineItem: [ { position: 20, label: 'Cost Center Group' } ]
+  @UI.selectionField: [ { position: 20 } ]
+  CostctrHierGrp;
+
+  @UI.lineItem: [ { position: 30, label: 'Valid To' } ]
+  ValidTo;
+
+  @EndUserText.label: 'Valid From'
+  @UI.lineItem: [ { position: 40, label: 'Valid From' } ]
+  @UI.selectionField: [ { position: 30 } ]
+  ValidFrom;
+
+  @UI.lineItem: [ { position: 50, label: 'Cost Center Type' } ]
+  CostcenterType;
+
+  @UI.lineItem: [ { position: 60, label: 'Company Code' } ]
+  CompCode;
+
+  @UI.lineItem: [ { position: 70, label: 'Profit Center' } ]
+  ProfitCtr;
+
+  @UI.lineItem: [ { position: 80, label: 'Person Responsible' } ]
+  PersonInCharge;
+
+  @UI.lineItem: [ { position: 90, label: 'Cost Center Name' } ]
+  Name;
+
+  @UI.lineItem: [ { position: 100, label: 'Created By' } ]
+  LocalCreatedBy;
+
+  @UI.lineItem: [ { position: 110, label: 'Changed By' } ]
+  LastChangedBy;
+
+  @UI.lineItem: [ { position: 120, label: 'Changed At' } ]
+  LastChangedAt;
+}

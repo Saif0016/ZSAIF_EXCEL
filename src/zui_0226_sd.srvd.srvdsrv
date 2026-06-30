@@ -1,0 +1,4 @@
+@EndUserText.label: 'Cost Center service def'
+define service ZUI_0226_SD {
+  expose ZC_0226_SD;
+}
